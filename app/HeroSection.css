@@ -82,8 +82,7 @@
 }
 
 .title-gradient {
-  color: #6599ff;
-  background: linear-gradient(90deg, #4aa9f4 0%, #8b80f6 100%);
+  color: var(--text-main);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
