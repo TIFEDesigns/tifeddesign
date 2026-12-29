@@ -5,7 +5,7 @@ import './HeroSection.css';
 export const HeroSection: React.FC = () => {
   return (
     <main className="hero-shell">
-      <section id="home" className="hero-panel">
+      <section id="home" className="section">
         <div className="hero-content">
           <span className="section-tag">
             <span className="tag-bolt">ϟ</span>
