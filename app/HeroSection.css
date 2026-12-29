@@ -79,13 +79,7 @@
 .gradient-title span {
   display: block;
   white-space: nowrap;
-}
-
-.title-gradient {
   color: var(--text-main);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
 }
 
 .hero-description {
@@ -185,14 +179,6 @@
   font-size: 18px;
   font-weight: 900;
   line-height: 1.1;
-}
-
-.stat-item:nth-child(2) strong {
-  color: #4d9cf8;
-}
-
-.stat-item:nth-child(3) strong {
-  color: #9280ff;
 }
 
 .stat-item > span {
