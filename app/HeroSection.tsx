@@ -8,14 +8,13 @@ export const HeroSection: React.FC = () => {
       <section id="home" className="hero-panel">
         <div className="hero-content">
           <span className="section-tag">
-            <span className="tag-bolt">ϟ</span>
-            WELCOME TO MY WORLD // NEXT-GEN AI ANIMATION
+            WELCOME TO MY WORLD | AI ANIMATION
           </span>
 
           <h1 className="gradient-title">
-            <span className="title-white">AI ANIMATION</span>
-            <span className="title-cyan">BEYOND</span>
-            <span className="title-gradient">IMAGINATION</span>
+            <span>AI ANIMATION</span>
+            <span>BEYOND</span>
+            <span>IMAGINATION</span>
           </h1>
 
           <p className="hero-description">
