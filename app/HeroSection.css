@@ -16,24 +16,7 @@
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Subtle futuristic grid behind the main panel */
-.hero-shell::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  background-image:
-    linear-gradient(rgba(0, 190, 230, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 190, 230, 0.055) 1px, transparent 1px);
-  background-size: 42px 42px;
-  mask-image: linear-gradient(
-    to bottom,
-    transparent,
-    black 15%,
-    black 85%,
-    transparent
-  );
-}
+
 
 /* Decorative background glows */
 .hero-shell::after {
