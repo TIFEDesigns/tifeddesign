@@ -7,7 +7,6 @@ export const HeroSection: React.FC = () => {
     <section id="home" className="section">
       <div className="hero-content">
         <span className="section-tag">
-          <span className="tag-bolt">ϟ</span>
           WELCOME TO MY WORLD // NEXT-GEN AI ANIMATION
         </span>
 
