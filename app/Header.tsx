@@ -43,11 +43,9 @@ export const Header: React.FC<HeaderProps> = ({
         ))}
       </nav>
 
-<<<<<<< HEAD
+
     {/*
-=======
-      {/*
->>>>>>> 3e8f61467e9b28278a1abd674391671435161c79
+
       <div className="tifed-header-actions">
         <span className="tifed-header-descriptor">
           AI ANIMATION &amp; VISUAL EXPERIENCES
@@ -66,7 +64,7 @@ export const Header: React.FC<HeaderProps> = ({
           </span>
         </button>
       </div>
-      */}
+    */}
     </header>
   );
 };
